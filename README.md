@@ -1,1 +1,0 @@
-# hisense-online-shop
