@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HISENCE |ONLINE SHOPPING</title>
+    <meta name="description" content="Welcome to HISENSE online shopping store.">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+   <header class="site-header">
+<div class="container nav">
+<a href="index.html" 
+class="logo">HISENSE</a>
+<button class="nav-toggle" aria-label="Toggle menu">☰</button>
+<nav class="nav-links">
+<a href="index.html" aria-current="page">Home</a>
+<a href="shop.html">Shop</a>
+<a href="#about">About</a>
+</nav> 
+<button class="cart-btn" data-cart-open aria-label="Open cart">
+Cart <span class="badge" data-cart-count>0</span>
+</button>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="container hero-inner">
+<div class="hero-text">
+<p class="eyebrow">Welcome to Hisense</p>
+<h1>Shop Smarter. Live Better.</h1>
+<p class="lead">Discover quality products at affordable prices.
+    Enjoy convenient shopping with HISENSE.
+</p>
+<div class="hero-actions">
+<a href="shop.html" class="btn">Shop Now</a>
+<a href="#featured" class="btn btn-ghosht">Explore products</a>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+</div>
+</div>
+</section>
+
+<section class="perks">
+<div class="container perks-grid">
+<div><strong>Quallity products</strong><span>products you can trust</span>
+</div>
+<div><strong>Affordable prices</strong><span>Great value for money</span>
+</div>
+<div><strong>Easy shopping</strong><span>Shop conveniently</span></div>
+</div>
+</section>
+
+<section class="section" id="featured">
+<div class="container">
+<div class="section-head">
+<h2>Bestsellers</h2>
+<a href="shop.html" class="link">View all →</a>
+</div>
+<div class="grid" id="featured-grid"></div>
+</div>
+</section>
+
+<section class="section section-alt">
+<div class="container">
+<div class="section-head">
+<h2>Shop by Category</h2>
+</div>
+<div class="category-grid" id="category-grid"></div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="container about">
+<h2>About us</h2>
+<p>Welcome to HISENSE, your online shopping destination.
+    Our goal is to make shopping simple, convenient and enjoyable 
+    by bringing quality products closer to our customers.
+</p>
+<p></p>
+<div class="container about">
+    <h3>Home appliances</h3>
+    <p>Refrigerator<br>
+    Air conditioner<br>
+    washing machine</p>
+    <h3>Television</h3>
+    <p>LED Television<br>
+    Smart Television</p>
+    <h3>Sound Devices</h3>
+    <p>Wireless speaker<br>
+    Sound bar</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p>&copy; <span id="year"></span> HISENSE. All rights reserved.
+</p>
+</div>
+</footer>
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping
+cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close
+cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+<script src="JS/products.js"></script>
+<script src="Js/cart.js"></script>
+<script src="Js/home.js"></script>
+
+</body>
+</html>
